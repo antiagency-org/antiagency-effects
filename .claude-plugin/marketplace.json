@@ -14,7 +14,7 @@
       "name": "antiagency-effects",
       "source": "./",
       "description": "Find starting values and layer order for motion trails, selective composites and print effects.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }

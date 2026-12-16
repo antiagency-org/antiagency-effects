@@ -1,6 +1,6 @@
 {
   "name": "antiagency-effects",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find starting values and layer order for motion trails, selective composites and print effects.",
   "author": {
     "name": "ANTIAGENCY",
@@ -11,7 +11,12 @@
   "license": "MIT",
   "keywords": [
     "antiagency",
-    "antiagency effects"
+    "antiagency effects",
+    "video editing",
+    "motion design",
+    "compositing",
+    "halftone",
+    "motion trails"
   ],
   "privacyPolicyUrl": "https://effects.antiagency.org/privacy"
 }

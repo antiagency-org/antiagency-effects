@@ -2,11 +2,33 @@
 
 “Turn just the jellyfish into glowing dots. Leave the water clean.”
 
-Get a layer stack, starting values and a way to check the result at delivery size. Six recipes for moving footage, available through three skills and a public MCP server.
+[![One shot with three looks, from left to right — Late Checkout, Cold Pins and Three Clocks](https://effects.antiagency.org/looks.gif)](https://effects.antiagency.org/)
+
+Get a layer stack, starting values and a way to check the result at delivery size. The three skills include six recipes. The optional MCP server supplies the latest settings without receiving your footage.
 
 [Browse the looks](https://effects.antiagency.org) · [Watch the MCP walkthrough](https://effects.antiagency.org/review.mp4)
 
+## Codex and other skill clients
+
+Try one skill in your project.
+
+```sh
+npx skills add antiagency-org/antiagency-effects --skill subject-composite -a codex
+```
+
+Ask for the jellyfish shot above. You should get **Cold Pins**, a clean water layer, a subject matte and a point pass confined to that matte. Check the edges at the beginning, middle and end of the shot.
+
+To choose another skill, run `npx skills add antiagency-org/antiagency-effects --list`. Use `motion-trails` for repeated poses or RGB delays and `print-separation` for halftone or ink.
+
+For live recipe lookup in Codex, connect the server once.
+
+```sh
+codex mcp add antiagency-effects --url https://effects.antiagency.org/mcp
+```
+
 ## Claude Code
+
+The plugin includes all three skills and the MCP connection.
 
 ```text
 /plugin install antiagency-effects --marketplace antiagency-org/antiagency-effects
@@ -16,7 +38,7 @@ If your version uses two steps, run `/plugin marketplace add antiagency-org/anti
 
 ## Other MCP clients
 
-Add `https://effects.antiagency.org/mcp` as a Streamable HTTP server with no authentication. Keep one connection active. [Setup guide](https://effects.antiagency.org/connect)
+Add `https://effects.antiagency.org/mcp` as a Streamable HTTP server with no authentication. Keep one connection active. [Setup guide](https://effects.antiagency.org/connect) · [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/org.antiagency.effects%2Fantiagency-effects/versions/latest)
 
 ## Try a shot
 
