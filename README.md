@@ -9,10 +9,10 @@ Get a layer stack, starting values and a way to check the result at delivery siz
 ## Claude Code
 
 ```text
-/plugin install antiagency-effects --marketplace ljckn13/antiagency-effects
+/plugin install antiagency-effects --marketplace antiagency-org/antiagency-effects
 ```
 
-If your version uses two steps, run `/plugin marketplace add ljckn13/antiagency-effects` and then `/plugin install antiagency-effects@antiagency`. Run `/mcp` to check the connection.
+If your version uses two steps, run `/plugin marketplace add antiagency-org/antiagency-effects` and then `/plugin install antiagency-effects@antiagency`. Run `/mcp` to check the connection.
 
 ## Other MCP clients
 
@@ -34,4 +34,4 @@ The only service endpoint in this plugin is `https://effects.antiagency.org/mcp`
 
 The [MIT licence](LICENSE) covers the plugin configuration and skills. The brand, logo, hosted content and desktop editor are separate.
 
-Maintained by Leon Jacken · [Support](https://effects.antiagency.org/support) · [Privacy](https://effects.antiagency.org/privacy) · [Service terms](https://effects.antiagency.org/terms)
+Maintained by ANTIAGENCY · [info@antiagency.org](mailto:info@antiagency.org) · [Support](https://effects.antiagency.org/support) · [Privacy](https://effects.antiagency.org/privacy) · [Service terms](https://effects.antiagency.org/terms)
