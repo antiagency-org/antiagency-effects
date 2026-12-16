@@ -1,0 +1,20 @@
+{
+  "name": "antiagency",
+  "description": "Find starting values and layer order for motion trails, selective composites and print effects.",
+  "metadata": {
+    "description": "Find starting values and layer order for motion trails, selective composites and print effects."
+  },
+  "owner": {
+    "name": "Leon Jacken",
+    "email": "info@antiagency.org",
+    "url": "https://antiagency.org"
+  },
+  "plugins": [
+    {
+      "name": "antiagency-effects",
+      "source": "./",
+      "description": "Find starting values and layer order for motion trails, selective composites and print effects.",
+      "version": "0.1.0"
+    }
+  ]
+}
